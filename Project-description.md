@@ -1,1 +1,3 @@
-Welcome to GMANGrunt, MongoDB, Angular, NodeJS -starter-kit!
+Welcome to GMAN
+
+Grunt, MongoDB, Angular, NodeJS -starter-kit!
